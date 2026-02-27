@@ -1,0 +1,29 @@
+# Build and output directories
+build/
+cmake-build-*/
+out/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.o
+*.a
+*.so
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+Testing/
+
+# Test outputs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
